@@ -55,9 +55,17 @@
         Denver Metro Area & Front Range Communities
     </p>
 
-    <a class="button" href="mailto:Nicholas.Christenson.Design@gmail.com">
-        Email Navigation Design Studio
-    </a>
+<button class="button" onclick="copyEmail()">
+    Copy Email Address
+</button>
+
+<script>
+function copyEmail() {
+    navigator.clipboard.writeText("Nicholas.Christenson.Design@gmail.com");
+
+    alert("Email copied: Nicholas.Christenson.Design@gmail.com");
+}
+</script>  
 
 </section>
 
